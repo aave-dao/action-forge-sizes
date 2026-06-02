@@ -1,5 +1,5 @@
 {
-  "name": "@bgd-labs/action-forge-sizes",
+  "name": "@aave-dao/action-forge-sizes",
   "version": "1.0.0",
   "description": "Compares the sizes of two Forge outputs",
   "files": [
@@ -12,7 +12,7 @@
     "build": "tsup",
     "test": "vitest"
   },
-  "author": "BGD labs",
+  "author": "Aave Labs",
   "license": "MIT",
   "devDependencies": {
     "@actions/core": "^1.11.1",
